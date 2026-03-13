@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import "./fonts";
 @import './base';
+@import './components';
 
 @theme {
   --font-roboto: 'Roboto', sans-serif;
@@ -129,4 +130,8 @@
   max-width: 1340px;
   margin: 0 auto;
   padding: 0 20px;
+}
+
+body {
+  @apply font-roboto;
 }

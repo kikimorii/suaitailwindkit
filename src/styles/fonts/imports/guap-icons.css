@@ -1,14 +1,14 @@
 @font-face {
 	font-display: block;
 	font-family: guap-icons;
-	src: url('https://src.guap.ru/libs/guap-icons-11/fonts/guap-icons.eot?1zm9cz');
+	src: url('https://src.guap.ru/libs/guap-icons/11/fonts/guap-icons.eot?1zm9cz');
 	src:
-		url('https://src.guap.ru/libs/guap-icons-11/fonts/guap-icons.eot?1zm9cz#iefix')
+		url('https://src.guap.ru/libs/guap-icons/11/fonts/guap-icons.eot?1zm9cz#iefix')
 			format('embedded-opentype'),
-		url('https://src.guap.ru/libs/guap-icons-11/fonts/guap-icons.ttf?1zm9cz')
+		url('https://src.guap.ru/libs/guap-icons/11/fonts/guap-icons.ttf?1zm9cz')
 			format('truetype'),
-		url('https://src.guap.ru/libs/guap-icons-11/fonts/guap-icons.woff?1zm9cz')
+		url('https://src.guap.ru/libs/guap-icons/11/fonts/guap-icons.woff?1zm9cz')
 			format('woff'),
-		url('https://src.guap.ru/libs/guap-icons-11/fonts/guap-icons.svg?1zm9cz#guap-icons')
+		url('https://src.guap.ru/libs/guap-icons/11/fonts/guap-icons.svg?1zm9cz#guap-icons')
 			format('svg');
 }
