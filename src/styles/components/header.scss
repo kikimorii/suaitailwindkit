@@ -211,4 +211,8 @@
     }
 }
 
-.headerWrapper {}
+.fdpo {
+    & .headerWrapper {
+        @apply font-ibm-plex;
+    }
+}
