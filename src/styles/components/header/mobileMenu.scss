@@ -1,0 +1,134 @@
+.mobile-menu_wrapper {
+    position: relative;
+
+    @media screen and (min-width: 768px) {
+        display: none;
+    }
+
+    & .mobile-menu {
+        position: absolute;
+        width: 100%;
+        left: -100vw;
+        top: -3000vh;
+
+        min-height: 100vh;
+        padding-top: 57px;
+        padding-bottom: 80px;
+
+        font-size: 20px;
+        background-color: white;
+
+        @media (max-width: 576px) {
+            padding-top: 50px;
+        }
+
+        & ul {
+            & {
+                margin-left: 0;
+                margin-bottom: 0;
+
+                list-style-type: none;
+            }
+        }
+
+        &>ul {
+            border-bottom: 2px solid #005AAA;
+        }
+
+        & li {
+            padding: 0 30px;
+            border-bottom: 2px solid #E8EDF1;
+
+            &:last-child {
+                border-bottom: 0;
+            }
+        }
+
+        a {
+            &:not(.link-social) {
+                @apply text-cyan-700;
+                text-decoration: none;
+                padding: 20px 0px;
+                display: block;
+            }
+        }
+
+        &.active {
+            left: 0;
+            top: 0
+        }
+
+        & .mobile-menu_list {
+            position: relative;
+
+            &>li {
+
+                display: flex;
+                justify-content: space-between;
+
+                font-size: 22px;
+                font-weight: 500;
+                color: #005AAA;
+
+                &::after {
+                    content: '\f285';
+                    font-family: 'bootstrap-icons';
+                }
+            }
+
+            & li:not([class]) {
+                padding: 20px !important;
+            }
+
+            & .mobile-menu_list_inner {
+                position: absolute;
+                top: -3000vh;
+                left: -100vw;
+
+                width: 100%;
+                min-height: calc(100vh - 80px);
+
+                background-color: white;
+                font-size: 20px;
+                font-weight: 400;
+                color: black;
+
+                &.active {
+                    left: 0;
+                    top: 0;
+                }
+
+                li:not([class]) {
+                    padding: 0px 30px !important;
+                }
+
+                & li {
+                    &:last-child {
+                        border-bottom: 2px solid #E8EDF1;
+                    }
+                }
+
+                & .mobile-menu_list_inner-next {
+                    display: flex;
+                    justify-content: space-between;
+                    padding: 20px 30px !important;
+
+                    &::after {
+                        content: "\F285";
+                        font-family: 'bootstrap-icons';
+                    }
+                }
+            }
+        }
+
+        & .mobile-menu_links {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            padding: 19px 0px;
+            background-color: #F2F7FB;
+        }
+    }
+}

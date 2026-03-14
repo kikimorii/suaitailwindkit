@@ -1,0 +1,44 @@
+.burger-icon {
+    @apply relative size-6;
+
+    &.active {
+        & .burger_bar:nth-of-type(1) {
+            @apply hidden;
+        }
+
+        & .burger_bar:nth-of-type(2) {
+            top: 50%;
+            transform: translate(-50%, 0%) rotate(45deg);
+        }
+
+        & .burger_bar:nth-of-type(3) {
+            top: 50%;
+            transform: translate(-50%, 0%) rotate(-45deg);
+        }
+    }
+}
+
+.burger_bar {
+    width: 18px;
+    height: 2px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 4px;
+    transform: translate(-50%, -50%);
+    transition: all 0.3s ease-in-out;
+
+    @apply bg-blue-main;
+
+    &:nth-child(2) {
+        top: calc(50% - 4px);
+    }
+
+    &:nth-child(3) {
+        top: calc(50% + 4px);
+
+        @media screen and (max-width: 768px) {
+            top: calc(50% + 4px);
+        }
+    }
+}
