@@ -1,0 +1,42 @@
+@layer components {
+	.intro {
+		@apply pt-24 pb-8 sm:pb-12;
+	}
+
+	.intro-container {
+		@apply z-1 relative;
+	}
+
+	.intro_logo {
+		@apply absolute z-0 top-[-4rem] left-[-4rem] aspect-auto w-80;
+	}
+	.intro-text {
+		@apply text-center relative p-4 mb-12 bg-gray-opacity-500 rounded-xl lg:bg-inherit;
+	}
+	.intro-nav {
+		@apply w-max gap-2 p-2 bg-white-main relative rounded-2xl flex items-center list-none! mx-auto! max-w-full overflow-y-hidden overflow-x-auto;
+	}
+	.intro-nav__link {
+		@apply text-gray-main px-3 py-2 sm:p-4 font-medium rounded-2xl! hover:bg-aqua-100! block! whitespace-nowrap sm:px-5.25!;
+	}
+	/* .intro-nav__link.active {
+		@apply bg-blue-100;
+	} */
+	.intro-nav__link.active {
+		@apply bg-salmon-main! text-white-main!;
+	}
+	.dropdown {
+		@apply relative;
+	}
+	.dropdown-menu {
+		@apply hidden;
+	}
+
+	.dropdown-menu.show {
+		@apply flex flex-col absolute bg-white-main rounded-2xl p-2 gap-2 sm:top-20 bottom-16 h-max;
+	}
+
+	.dropdown-item {
+		@apply p-4 text-gray-main font-medium rounded-2xl! hover:bg-blue-100! block! whitespace-nowrap;
+	}
+}

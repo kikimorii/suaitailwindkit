@@ -1,0 +1,47 @@
+@layer components {
+	.cards {
+		@apply py-6 sm:pt-9 sm:pb-18;
+	}
+	.cards-title {
+		@apply text-white-main pb-4 sm:pb-6;
+	}
+	.cards-title h2 {
+		@apply mb-4;
+	}
+	.cards-title_switch {
+		@apply flex gap-2 p-1.5 bg-gray-600 rounded-3xl w-max max-w-full overflow-x-auto;
+	}
+	.cards-title_switch button.active {
+		@apply bg-aqua-main! py-3 px-4.5 rounded-2xl! whitespace-nowrap text-gray-main!;
+	}
+	.cards-title_switch button {
+		@apply py-3 px-4.5 rounded-2xl! whitespace-nowrap hover:bg-aqua-200 hover:text-gray-main;
+	}
+	.cards-content_list {
+		@apply grid grid-cols-1 gap-3 list-none! m-0!;
+	}
+	.cards-content_list.sm {
+		@apply sm:grid-cols-2;
+	}
+	.cards-content_list.md {
+		@apply md:grid-cols-2;
+	}
+	.cards-content_list.lg {
+		@apply lg:grid-cols-2;
+	}
+	.cards-item a {
+		@apply block text-white-main! bg-gray-600 hover:bg-gray-500 rounded-3xl p-6 h-full transition-colors duration-200;
+	}
+	.cards-item h2 {
+		@apply text-5xl! sm:text-8xl! mb-6! p-0! sm:pb-6 font-bold;
+	}
+	.cards-item h5 {
+		@apply text-lg! sm:text-xl! font-medium pb-0!;
+	}
+	.cards-item p + h5 {
+		@apply mb-3!;
+	}
+	.cards-item p {
+		@apply text-white-400 text-base! sm:text-lg! mt-auto mb-0! pb-0!;
+	}
+}

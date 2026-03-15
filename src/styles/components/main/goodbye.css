@@ -1,0 +1,39 @@
+@layer components {
+	.goodbye {
+		@apply py-40;
+	}
+	.goodbye_wrapper {
+		@apply flex flex-col gap-9 items-center p-9 rounded-xl;
+	}
+	.goodbye_wrapper h2 {
+		@apply text-center text-4xl! md:text-6xl!;
+	}
+	.goodbye_wrapper span {
+		@apply text-salmon-main;
+	}
+	.goodbye_wrapper > div {
+		@apply flex gap-6 items-center flex-col sm:flex-row;
+	}
+	.goodbye_wrapper a {
+		@apply text-white-main! border-1 rounded-xl border-black-main bg-black-main py-2 px-4 hover:bg-black-500;
+	}
+	.goodbye_wrapper a.alt {
+		@apply border-salmon-main bg-salmon-main hover:bg-salmon-opacity-500;
+	}
+}
+
+/* .goodbye {
+	background-image: url(/public/assets/goodbye.png);
+	background-repeat: repeat;
+	background-position-x: center;
+	background-position-y: center;
+	background-repeat: no-repeat;
+} */
+
+.goodbye {
+	background-image: url(https://guap.ru/assets/oleg/inst/assets/goodbyeFDPO.jpg);
+	background-repeat: repeat;
+	background-position-x: center;
+	background-position-y: center;
+	background-size: contain;
+}

@@ -1,0 +1,65 @@
+@layer components {
+	.projects {
+		@apply py-6 sm:pt-9 sm:pb-16;
+	}
+	.projects h2 {
+		@apply lg:text-center pb-2 lg:pb-6;
+	}
+	.projects_wrapper {
+		@apply lg:flex lg:gap-3 lg:max-h-[650px] xl:max-h-[780px];
+	}
+	.projects-list {
+		@apply list-none! m-0! flex flex-col gap-2 p-3 bg-white-main rounded-xl w-full lg:w-auto lg:flex-1 lg:basis-2/5 xl:basis-1/3 overflow-y-auto;
+	}
+	.projects-list_item button {
+		@apply rounded-xl py-4 px-4.5 flex gap-4 items-start hover:bg-aqua-100! transition-colors ease-in-out duration-300 w-full;
+	}
+	.projects-list_item button.active {
+		@apply bg-aqua-100!;
+	}
+	.projects-item_icon {
+		@apply rounded-xl border-aqua-100 border-[1px] flex items-center justify-center size-15 ease-in-out transition-colors duration-300 shrink-0;
+	}
+	.projects-list button:hover .projects-item_icon,
+	.projects-list button.active .projects-item_icon {
+		@apply border-gray-main bg-gray-600;
+	}
+	.projects-item_icon i {
+		@apply text-2xl! text-gray-main transition-colors duration-300 ease-in-out;
+	}
+	.projects-list button:hover i:not(.bi-chevron-right),
+	.projects-list button.active i:not(.bi-chevron-right) {
+		@apply text-white-main!;
+	}
+	.projects-item_text h6 {
+		@apply text-gray-main! pb-1! m-0! text-left;
+	}
+	.projects-item_text i {
+		@apply lg:hidden;
+	}
+	.projects-item_text p {
+		@apply text-gray-500! p-0! m-0! text-left;
+	}
+
+	.projects-content {
+		@apply p-3 bg-white-main rounded-xl relative lg:flex-1 lg:basis-3/5 xl:basis-2/3 lg:flex flex-col justify-between hidden;
+	}
+	.projects-content button {
+		@apply md:hidden absolute right-3 top-3 size-9 flex justify-center items-center block;
+	}
+	.project-content i {
+		@apply text-white-main text-2xl;
+	}
+	.projects-content img {
+		@apply rounded-xl mb-4 lg:max-h-[315px] lg:w-full xl:max-h-none object-cover;
+	}
+	.projects-content h4 {
+		@apply m-0! pb-3 text-gray-main lg:line-clamp-2;
+	}
+	.projects-content p {
+		@apply text-gray-main lg:line-clamp-4;
+	}
+	.projects-content a {
+		@apply text-white-main! bg-salmon-main rounded-xl py-1 px-2 text-sm sm:text-base md:text-xl md:py-3 md:px-6 cursor-pointer hover:bg-salmon-600;
+	}
+}

@@ -1,0 +1,14 @@
+@layer components {
+	.partners {
+		@apply py-6 sm:py-9 overflow-hidden;
+	}
+	.partners_list {
+		@apply flex justify-between gap-4 list-none!;
+	}
+	.partners_list a {
+		@apply w-[115px] h-[70px] sm:w-[240px] sm:h-[130px] block;
+	}
+	.partners_list img {
+		@apply object-cover w-full h-full;
+	}
+}

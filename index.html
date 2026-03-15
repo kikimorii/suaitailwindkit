@@ -7,15 +7,572 @@
     <link rel="stylesheet" href="/src/styles/main.css">
     <title>tailwindLayout</title>
   </head>
-  <body>
+  <body class="fdpo">
     <div class="body_wrapper">
-      <div class="content">
+      <div class="mainWrapper">
         <div class="headerWrapper" id="header">
           
         </div>
-        <main class="mainContent">
-
-        </main>
+        <main>
+			<div class="intro bg-gray-main pt-21">
+				<div class="intro-container container">
+					<img src="https://guap.ru/assets/oleg/inst/assets/fdpo_logo.svg" alt="" class="intro_logo" />
+					<div class="intro-text">
+						<h1 class="text-white-main">
+							Факультет дополнительного <br class="hidden sm:block" />
+							профессионального образования
+						</h1>
+					</div>
+					<ul class="intro-nav">
+						<li class="intro-nav__item">
+							<a href="#" class="intro-nav__link active">
+								<i class="bi bi-house-fill"></i>
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a
+								target="_blank"
+								href="https://fdpo.guap.ru/corp"
+								class="intro-nav__link"
+							>
+								Бизнесу
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_blank" href="https://fdpo.guap.ru/" class="intro-nav__link">
+								Программы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./docs.html" class="intro-nav__link">
+								Документы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./contacts.html" class="intro-nav__link">
+								Контакты
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="news bg-aqua-100">
+				<div class="news-container container">
+					<div class="news-header">
+						<h2 class="news-header_title">Новости</h2>
+						<div class="news-header_buttons">
+							<button data-news-scroll="prev">
+								<i class="bi bi-chevron-left"></i>
+							</button>
+							<button data-news-scroll="next">
+								<i class="bi bi-chevron-right"></i>
+							</button>
+						</div>
+					</div>
+					<div class="news-cards">
+						<ul class="news-cards_list">
+							<li class="news-card">
+								<a href="#" class="news-card_link">
+									<img
+										src="https://media.guap.ru/24215/_title.jpg?s=lg"
+										alt="newsimage"
+									/>
+									<div class="news-card_text">
+										<div>
+											<h4 class="news-card_title">«Наука — дело семейное»</h4>
+											<p class="news-card_description">
+												5 февраля в ГУАП состоялась тематическая встреча с представителями
+												образовательных династий университета.
+											</p>
+										</div>
+										<small>5 февраля 2026</small>
+									</div>
+								</a>
+							</li>
+							<li class="news-card">
+								<a href="#" class="news-card_link">
+									<img
+										src="https://media.guap.ru/24209/_title.jpg?s=lg"
+										alt="newsimage"
+									/>
+									<div class="news-card_text">
+										<div>
+											<h4 class="news-card_title">
+												Обсуждение организационных вопросов старта сетевой программы по
+												направлению 24.05.06 «Системы управления летательными аппаратами»
+												ГУАП и БГТУ «ВОЕНМЕХ» им. Д. Ф. Устинова
+											</h4>
+											<p class="news-card_description">
+												Встреча прошла в рамках предстоящего заключения договора о сетевом
+												взаимодействие между университетами.
+											</p>
+										</div>
+										<small>4 февраля 2026</small>
+									</div>
+								</a>
+							</li>
+							<li class="news-card">
+								<a href="#" class="news-card_link">
+									<img
+										src="https://media.guap.ru/24223/_title.jpg?s=lg"
+										alt="newsimage"
+									/>
+									<div class="news-card_text">
+										<div>
+											<h4 class="news-card_title">Экскурсия для ГБОУ школы №428</h4>
+											<p class="news-card_description">
+												4 февраля наш университет посетили обучающиеся 10 инженерного класса
+												класса ГБОУ школы №428.
+											</p>
+										</div>
+										<small>4 февраля 2026</small>
+									</div>
+								</a>
+							</li>
+							<li class="news-card">
+								<a href="#" class="news-card_link">
+									<img
+										src="https://media.guap.ru/24198/_title.jpg?s=lg"
+										alt="newsimage"
+									/>
+									<div class="news-card_text">
+										<div>
+											<h4 class="news-card_title">
+												Открытый урок для учащихся 10 класса «Космический»
+											</h4>
+											<p class="news-card_description">
+												В Янинском Центре образования (г. Янино-1, ул. Новая, д. 17) прошел
+												открытый урок для учащихся 10 класса «Космический».
+											</p>
+										</div>
+										<small>12 апреля 2026</small>
+									</div>
+								</a>
+							</li>
+							<li class="news-card">
+								<a href="#" class="news-card_link">
+									<img
+										src="https://media.guap.ru/24194/_title.jpg?s=lg"
+										alt="newsimage"
+									/>
+									<div class="news-card_text">
+										<div>
+											<h4 class="news-card_title">
+												В ГУАП завершились практикоориентированные экзамены
+											</h4>
+											<p class="news-card_description">
+												С 19 по 22 января на базе Санкт-Петербургского государственного
+												университета аэрокосмического приборостроения прошла серия
+												практикоориентированных экзаменов — ключевое событие, подводящее
+												итог освоения «дисциплин будущего» в осеннем семестре
+											</p>
+										</div>
+										<small>30 января 2026</small>
+									</div>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="content">
+				<div class="container">
+					<h2>О факультете</h2>
+					<p>
+						Факультет дополнительного профессионального образования (ФДПО) ГУАП –
+						единый образовательный центр университета, реализующий образовательные
+						программы повышения квалификации и профессиональной переподготовки по всем
+						направлениям (профилям) подготовки специалистов в рамках Лицензии
+						Федеральной службы по надзору в сфере образования и науки, большая часть
+						которых по приоритетным направлениям развития экономики России
+					</p>
+					<h2>Наши приемущества:</h2>
+					<ul>
+						<li>
+							Разработка программ повышения квалификации и профессиональной
+							переподготовки по заявкам предприятий и организаций под конкретные
+							рабочие места
+						</li>
+						<li>
+							Наличие программ, связанных с основной направленностью ГУАП -
+							аэрокосмическим приборостроением
+						</li>
+						<li>
+							Все возможные форматы обучения: очный, очно-заочный, дистанционный
+						</li>
+						<li>
+							Получение удостоверений о повышении квалификации и дипломов о
+							профессиональной переподготовке установленного образца
+						</li>
+						<li>
+							Успешный опыт реализации программ обучения граждан предпенсионного
+							возраста
+						</li>
+						<li>Постоянная актуализация учебных программ и материалов</li>
+					</ul>
+				</div>
+			</div>
+			<div class="about">
+				<div class="container">
+					<h2 class="sm:pb-2">Открывай новые возможности с нами</h2>
+					<p>
+						От программирования, аналитики данных до приборостроения
+						<br class="hidden lg:block" />
+						и технической эксплуатации летательных аппаратов
+					</p>
+					<ul class="about_list">
+						<li>
+							<a href="./docs.html">
+								<h2>16604</h2>
+								<p>слушателей за 5 лет</p>
+							</a>
+						</li>
+						<li>
+							<a href="#">
+								<h2>101</h2>
+								<p>предприятий-партнеров</p>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="goodbye">
+				<div class="container flex justify-center">
+					<div class="goodbye_wrapper bg-white-600">
+						<h2>До встречи<br />на <span>дне открытых дверей</span></h2>
+						<div>
+							<a href="mailto:fdpo@guap.ru">Написать на почту</a>
+							<a href="tel:+78129799939" class="alt">Позвонить</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<main>
+			<div class="intro bg-gray-main pt-21">
+				<div class="intro-container container">
+					<img src="./public/assets/fdpo logo.svg" alt="" class="intro_logo" />
+					<div class="intro-text">
+						<h6 class="text-white-main">&nbsp;</h6>
+						<h1 class="text-white-main">
+							Факультет дополнительного <br class="hidden sm:block" />
+							профессионального образования
+						</h1>
+					</div>
+					<ul class="intro-nav">
+						<li class="intro-nav__item">
+							<a href="./index.html" class="intro-nav__link">
+								<i class="bi bi-house-fill"></i>
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a
+								target="_blank"
+								href="https://fdpo.guap.ru/corp"
+								class="intro-nav__link"
+							>
+								Бизнесу
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_blank" href="https://fdpo.guap.ru/" class="intro-nav__link">
+								Программы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./docs.html" class="intro-nav__link active">
+								Документы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./contacts.html" class="intro-nav__link">
+								Контакты
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="content bg-white-main">
+				<div class="container">
+					<h2>Документация для слушателей</h2>
+					<p>
+						Для зачисления на дополнительную профессиональную программу необходимо
+						предоставить в деканат ФДПО ГУАП следующие документы:
+					</p>
+					<ol class="mb-6">
+						<li><a href="#">Заявление</a></li>
+						<li><a href="#">Согласие на обработку персональных данных</a></li>
+						<li><a href="#">Личная карточка</a></li>
+						<li>Копия паспорта (первая страница)</li>
+						<li>
+							Копия диплома о высшем (среднем профессиональном) образовании (если ФИО в
+							дипломе и паспорте разные, копия документа, подтверждающего смену
+							фамилии)
+						</li>
+						<li>Копия СНИЛС</li>
+						<li>
+							Договор:
+							<ul>
+								<li>
+									<a href="#"
+										>для физического лица (в двух экземплярах) трехсторонний договор
+										для</a
+									>
+								</li>
+								<li>
+									<a href="#"
+										>оплаты обучения сотрудника организацией (заполняется в трех
+										экземплярах)</a
+									>
+								</li>
+							</ul>
+						</li>
+					</ol>
+					<div class="flex gap-5 flex-wrap">
+						<a
+							href="https://docs.guap.ru/sveden/struct/pols/fdpo.pdf"
+							target="_blank"
+							class="link-button"
+						>
+							Положение о ФДПО <i class="bi bi-file-pdf"></i
+						></a>
+						<a
+							href="https://guap.ru/sveden/paid_edu"
+							target="_blank"
+							class="link-button"
+						>
+							Реквизиты для оплаты обучения <i class="bi bi-receipt"></i
+						></a>
+						<a href="https://fdpo.guap.ru/" target="_blank" class="link-button">
+							Подать заявку на обучение <i class="gi gi-study"></i
+						></a>
+					</div>
+				</div>
+			</div>
+			<div class="bg-aqua-100 diploma">
+				<div class="container flex gap-8 flex-col">
+					<h2>Дипломы об окончании</h2>
+					<div class="bg-gray-100 diploma-item">
+						<div class="diploma-item__text">
+							<h4>При профессиональной переподготовке</h4>
+							<p class="text-black-400">
+								Выдается диплом о профессиональной переподготовке установленного
+								образца. Диплом дает право ведения профессиональной деятельности в новой
+								сфере
+							</p>
+							<figure class="diploma-img__wrapper">
+								<img src="./public/assets/diploma.jpg" alt="Диплом" />
+							</figure>
+						</div>
+					</div>
+					<div class="bg-gray-100 diploma-item">
+						<div class="diploma-item__text">
+							<h4>При повышении квалификации</h4>
+							<p class="text-black-400">
+								Выдается удостоверение о повышении квалификации установленного образца
+							</p>
+							<figure class="diploma-img__wrapper">
+								<img src="./public/assets/certificate.jpg" alt="Удостоверение" />
+							</figure>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<main>
+			<div class="intro bg-gray-main pt-21">
+				<div class="intro-container container">
+					<img src="./public/assets/fdpo logo.svg" alt="" class="intro_logo" />
+					<div class="intro-text">
+						<h6 class="text-white-main">&nbsp;</h6>
+						<h1 class="text-white-main">
+							Факультет дополнительного <br class="hidden sm:block" />
+							профессионального образования
+						</h1>
+					</div>
+					<ul class="intro-nav">
+						<li class="intro-nav__item">
+							<a href="./index.html" class="intro-nav__link">
+								<i class="bi bi-house-fill"></i>
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a
+								target="_blank"
+								href="https://fdpo.guap.ru/corp"
+								class="intro-nav__link"
+							>
+								Бизнесу
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_blank" href="https://fdpo.guap.ru/" class="intro-nav__link">
+								Программы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./docs.html" class="intro-nav__link">
+								Документы
+							</a>
+						</li>
+						<li class="intro-nav__item">
+							<a target="_self" href="./contacts.html" class="intro-nav__link active">
+								Контакты
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="content bg-white">
+				<div class="container">
+					<h2>Контакты</h2>
+					<ul class="list-none ml-0">
+						<li class="flex gap-3">
+							<p class="text-gray-500">Адрес</p>
+							<p>Санкт-Петербург, Большая Морская 67, каб.14-22 и 14-20</p>
+						</li>
+						<li class="flex gap-3">
+							<p class="text-gray-500">Почта</p>
+							<a href="mailto:fdpo@guap.ru">fdpo@guap.ru</a>
+						</li>
+						<li class="flex gap-3">
+							<p class="text-gray-500">Телефон</p>
+							<a href="tel:+7 (812) 679-99-39">+7 (812) 679-99-39</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="contacts bg-gray-main text-white py-9">
+				<div class="container contacts__container">
+					<div class="contact">
+						<div class="contact__name">
+							<figure>
+								<img
+									src="./public/assets/contact.jpg"
+									alt="contact"
+									class="rounded-full"
+								/>
+							</figure>
+							<h4>Гайдукова Юлия Игоревна</h4>
+							<small>декан факультета</small>
+						</div>
+						<div class="contact__info">
+							<small>Большая Морская 67, каб. 14-18</small>
+							<small
+								><a href="#">+7 (9xx) xxx-xx-xx</a>
+								<a href="#">+7 (9xx) xxx-xx-xx</a></small
+							>
+							<small><a href="demodemo@guap.ru"> demodemo@guap.ru </a></small>
+						</div>
+					</div>
+					<div class="contact">
+						<div class="contact__name">
+							<figure>
+								<img
+									src="./public/assets/contact.jpg"
+									alt="contact"
+									class="rounded-full"
+								/>
+							</figure>
+							<h4>Гайдукова Юлия Игоревна</h4>
+							<small>декан факультета</small>
+						</div>
+						<div class="contact__info">
+							<small>Большая Морская 67, каб. 14-18</small>
+							<small
+								><a href="#">+7 (9xx) xxx-xx-xx</a>
+								<a href="#">+7 (9xx) xxx-xx-xx</a></small
+							>
+							<small><a href="demodemo@guap.ru"> demodemo@guap.ru </a></small>
+						</div>
+					</div>
+					<div class="contact">
+						<div class="contact__name">
+							<figure>
+								<img
+									src="./public/assets/contact.jpg"
+									alt="contact"
+									class="rounded-full"
+								/>
+							</figure>
+							<h4>Гайдукова Юлия Игоревна</h4>
+							<small>декан факультета</small>
+						</div>
+						<div class="contact__info">
+							<small>Большая Морская 67, каб. 14-18</small>
+							<small
+								><a href="#">+7 (9xx) xxx-xx-xx</a>
+								<a href="#">+7 (9xx) xxx-xx-xx</a></small
+							>
+							<small><a href="demodemo@guap.ru"> demodemo@guap.ru </a></small>
+						</div>
+					</div>
+					<div class="contact">
+						<div class="contact__name">
+							<figure>
+								<img
+									src="./public/assets/contact.jpg"
+									alt="contact"
+									class="rounded-full"
+								/>
+							</figure>
+							<h4>Гайдукова Юлия Игоревна</h4>
+							<small>декан факультета</small>
+						</div>
+						<div class="contact__info">
+							<small>Большая Морская 67, каб. 14-18</small>
+							<small
+								><a href="#">+7 (9xx) xxx-xx-xx</a>
+								<a href="#">+7 (9xx) xxx-xx-xx</a></small
+							>
+							<small><a href="demodemo@guap.ru"> demodemo@guap.ru </a></small>
+						</div>
+					</div>
+					<div class="contact">
+						<div class="contact__name">
+							<figure>
+								<img
+									src="./public/assets/contact.jpg"
+									alt="contact"
+									class="rounded-full"
+								/>
+							</figure>
+							<h4>Гайдукова Юлия Игоревна</h4>
+							<small>декан факультета</small>
+						</div>
+						<div class="contact__info">
+							<small>Большая Морская 67, каб. 14-18</small>
+							<small
+								><a href="#">+7 (9xx) xxx-xx-xx</a>
+								<a href="#">+7 (9xx) xxx-xx-xx</a></small
+							>
+							<small><a href="demodemo@guap.ru"> demodemo@guap.ru </a></small>
+						</div>
+					</div>
+					<div class="contact">
+						<div class="contact__name">
+							<figure>
+								<img
+									src="./public/assets/contact.jpg"
+									alt="contact"
+									class="rounded-full"
+								/>
+							</figure>
+							<h4>Гайдукова Юлия Игоревна</h4>
+							<small>декан факультета</small>
+						</div>
+						<div class="contact__info">
+							<small>Большая Морская 67, каб. 14-18</small>
+							<small
+								><a href="#">+7 (9xx) xxx-xx-xx</a>
+								<a href="#">+7 (9xx) xxx-xx-xx</a></small
+							>
+							<small><a href="demodemo@guap.ru"> demodemo@guap.ru </a></small>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
       </div>
       <footer class="footer">
       <div class="container">

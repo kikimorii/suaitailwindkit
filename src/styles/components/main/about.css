@@ -1,0 +1,23 @@
+@layer components {
+	.about {
+		@apply py-9 sm:py-20 bg-aqua-100;
+	}
+	.about h2 {
+		@apply text-center;
+	}
+	.about > .container > p {
+		@apply text-center md:text-2xl mb-6! md:mb-16!;
+	}
+	.about_list {
+		@apply list-none flex gap-4 md:gap-2 flex-col items-center m-0! p-0! md:flex-row justify-around;
+	}
+	.about_list li a {
+		@apply text-gray-main text-center flex size-50 md:size-58 lg:size-75 xl:size-87.5 justify-center items-center flex-col bg-aqua-200 hover:bg-aqua-300 rounded-full;
+	}
+	.about_list h2 {
+		@apply text-4xl lg:text-6xl! mb-0!;
+	}
+	.about_list p {
+		@apply mb-0!;
+	}
+}

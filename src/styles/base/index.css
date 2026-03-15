@@ -1,3 +1,6 @@
+@import './heading.css';
+@import './content.css';
+
 @layer theme {
     .body_wrapper {
         display: flex;
@@ -8,8 +11,15 @@
     html, body {
         height: 100%;
     }
+    main {
+        @apply sm:text-xl font-roboto;
+    }
 }
 
 .d-none {
     @apply !hidden;
+}
+
+.fdpo main {
+    @apply font-ibm-plex;       
 }
