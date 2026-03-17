@@ -133,6 +133,10 @@
   padding: 0 20px;
 }
 
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   @apply font-roboto;
 }
