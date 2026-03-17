@@ -190,9 +190,9 @@
     }
 
     & .link-social {
-        display: inline-block;
+        display: flex;
+        justify-content: center;
         align-content: center;
-        text-align: center;
         min-width: 42px;
         min-height: 42px;
         color: #FFFFFF;
