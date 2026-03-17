@@ -14,7 +14,7 @@
 		@apply text-center relative p-4 mb-12 bg-gray-opacity-500 rounded-xl lg:bg-inherit;
 	}
 	.intro-nav {
-		@apply w-max gap-2 p-2 bg-white-main relative rounded-2xl flex items-center list-none! mx-auto! max-w-full overflow-y-hidden overflow-x-auto;
+		@apply w-max gap-2 p-2 bg-white-main relative rounded-3xl flex items-center list-none! mx-auto! max-w-full overflow-y-hidden overflow-x-auto;
 	}
 	.intro-nav__link {
 		@apply text-gray-main px-3 py-2 sm:p-4 font-medium rounded-2xl! hover:bg-aqua-100! block! whitespace-nowrap sm:px-5.25!;
