@@ -10,7 +10,7 @@ export const App = () => {
             <Header></Header>
             <DesktopMenu></DesktopMenu>
             <MobileMenu></MobileMenu>
-            <Script module={true} strategy={'afterInteractive'} src={'/assets/main.js'}></Script>
+            {/* <Script module={true} strategy={'afterInteractive'} src={'/assets/main.js'}></Script> */}
         </>
     )
 }
