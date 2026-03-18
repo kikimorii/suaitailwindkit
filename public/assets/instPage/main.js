@@ -991,3 +991,22 @@ function processList(list, maxItems) {
 		allCards.forEach((card) => (card.style.display = 'block'));
 	}
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+  const nav = document.querySelector('.intro-nav');
+  const activeItem = document.querySelector('.intro-nav__item .active')?.closest('.intro-nav__item');
+  
+  if (nav && activeItem) {
+    setTimeout(() => {
+      const itemLeft = activeItem.offsetLeft;
+      const itemWidth = activeItem.offsetWidth;
+      const navWidth = nav.clientWidth;
+      
+      // Центрируем элемент
+      nav.scrollTo({
+        left: itemLeft - (navWidth - itemWidth) / 2,
+        behavior: 'smooth'
+      });
+    }, 100);
+  }
+});
